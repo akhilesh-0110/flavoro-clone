@@ -180,4 +180,4 @@ const FoodData = [
     rating: 4.8,
   },
 ];
-export default FoodData;
+  export default FoodData; 
