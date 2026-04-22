@@ -1,6 +1,6 @@
 import React from "react";
 import FoodCard from "./FoodCard";
-import FoodData from "../data/FoodData.js";
+import foodData from "../Data/foodData";
 import toast, { Toaster } from 'react-hot-toast';
 import {useSelector} from "react-redux";
 
@@ -16,7 +16,7 @@ const FoodItems = () => {
         <Toaster position="top-center"reverseOrder={false}/>
         <div className="flex flex-wrap gap-10 justify-center lg:justify-start mx-6 my-10">
 
-            {FoodData.filter((food) => {
+            {foodData.filter((food) => {
                 if(category === "All") {
                     return food.name.toLowerCase().includes(search.toLowerCase());
                 }

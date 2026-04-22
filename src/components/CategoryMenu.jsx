@@ -1,5 +1,5 @@
 import React, {useEffect, useState} from "react";
-import FoodData from "../data/FoodData.js";
+import foodData from "../Data/foodData";
 import { useDispatch, useSelector } from "react-redux";
 import { setCategory } from "../redux/slices/CategorySlice";
 
@@ -8,7 +8,7 @@ const CategoryMenu = () => {
 
     const listUniqueCategories = () => {
         const uniqueCategories = [
-            ...new Set(FoodData.map((food) => food.category)),
+            ...new Set(foodData.map((food) => food.category)),
         ];
         setCategories(uniqueCategories);
         console.log(uniqueCategories);
